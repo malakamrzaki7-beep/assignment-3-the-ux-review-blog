@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f0e8;
+    color: #171717;
+    font-family: Arial;
+}
+
+
+/* Navbar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    border-bottom: 2px solid black;
+}
+
+nav h2 {
+    font-size: 25px;
+}
+
+.links a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+
+button {
+    background-color: #f5d600;
+    border: 2px solid black;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Hero */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    border-bottom: 2px solid black;
+}
+
+.hero-text {
+    width: 45%;
+}
+
+.trending {
+    background-color: #f5d600;
+    padding: 10px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.watch {
+    background-color: white;
+}
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    border: 3px solid black;
+}
+
+
+/* Articles */
+
+.articles {
+    padding: 50px;
+    border-bottom: 2px solid black;
+}
+
+.articles h2 {
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+.article-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.article-card {
+    width: 33%;
+    background-color: white;
+    border: 2px solid black;
+    padding: 15px;
+}
+
+.article-card img {
+    width: 100%;
+    height: 200px;
+}
+
+.article-card p {
+    margin: 15px 0;
+}
+
+.article-card h3 {
+    font-size: 22px;
+}
+
+.load-button {
+    margin-top: 30px;
+}
+
+
+/* Trending */
+
+.trending-section {
+    padding: 50px;
+    border-bottom: 2px solid black;
+}
+
+.trending-section h2 {
+    margin-bottom: 25px;
+}
+
+.trend {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+    border: 2px solid black;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.trend h3 {
+    margin-bottom: 5px;
+}
+
+
+/* Categories */
+
+.categories {
+    padding: 50px;
+    border-bottom: 2px solid black;
+}
+
+.categories h2 {
+    margin-bottom: 25px;
+}
+
+.category-container {
+    display: flex;
+    gap: 15px;
+}
+
+.category-container div {
+    background-color: #f5d600;
+    border: 2px solid black;
+    padding: 15px;
+}
+
+
+/* Authors */
+
+.authors {
+    padding: 50px;
+    text-align: center;
+    border-bottom: 2px solid black;
+}
+
+.authors h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.author-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.author-card {
+    width: 33%;
+    background-color: white;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+.author-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.author-card p {
+    margin: 12px 0;
+}
+
+
+/* Community */
+
+.community {
+    padding: 60px;
+    background-color: #f5d600;
+    border-bottom: 2px solid black;
+}
+
+.community h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.community h3 {
+    margin-bottom: 20px;
+}
+
+.community p {
+    margin-bottom: 15px;
+}
+
+.community button {
+    background-color: black;
+    color: white;
+    margin-top: 15px;
+}
+
+
+/* Testimonials */
+
+.testimonials {
+    padding: 50px;
+    border-bottom: 2px solid black;
+}
+
+.testimonials h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.review-container {
+    display: flex;
+    gap: 20px;
+}
+
+.review-card {
+    width: 33%;
+    background-color: white;
+    border: 2px solid black;
+    padding: 25px;
+}
+
+.review-card p {
+    margin-bottom: 20px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 50px;
+}
+
+footer h2 {
+    margin-bottom: 20px;
+}
+
+footer h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin-bottom: 20px;
+}
+
+footer input {
+    padding: 12px;
+    border: 2px solid white;
+}
+
+footer button {
+    background-color: yellow;
+}
